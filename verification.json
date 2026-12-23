@@ -1,0 +1,93 @@
+{
+  "analysis": {
+    "file": "evidence/analysis.json",
+    "sha256": "a22c5c62b559090e04d8f56a251e8e616e26e3a8edf1323dceceed096209579f"
+  },
+  "code_files_sha256": {
+    "run.sh": "b98b2ee62c38a44f72d0790153de64eb0c4ef431b127e0e8dcdd2151eafcae63",
+    "tests/test_core.py": "b57732269b0809025381f2416a58ee32505b310000fa9336a343b33f697a0f46",
+    "tests/test_study.py": "1b02b6eab4f90aec72014da4408c61ffdb4ec3aa1d3b236086fd5a087e4d4d00",
+    "weather_study/__init__.py": "9c9bf0a3bf98ed33b58388f3be0300a29907a742d6aff50afcd111e2fb4bc9c8",
+    "weather_study/core.py": "a5d39f1e86a30044ed5d59c76abe8599a4595483cca6fb223f918514a7fb4282",
+    "weather_study/study.py": "ad97f2ec8368e45121152c8d2337fd85e61ba35b2397e4dc67c63dcd9adda99d"
+  },
+  "deferred_rank": 15,
+  "evidence": {
+    "files_sha256": {
+      "analysis.json": "a22c5c62b559090e04d8f56a251e8e616e26e3a8edf1323dceceed096209579f",
+      "daily-results.json": "321de2379ac8c75c9597dd3ccecc9a1c8982bd889404c9305c7111a39ea667be",
+      "protocol.json": "d28ebe8b9e284d7dd428d16789849f6e473b9acc32bb42bdb02f4cc17fb3ecd7",
+      "report.md": "f0355904c1391237b2d4239a74b5a8e041593b6ae88aae82e57206b16542f4e3",
+      "sample-trace.json": "c6304ebf0b7460ae44de174cfc9726b4ed35fd47f38abce553732f3c49a5ba4c"
+    },
+    "manifest": "evidence/manifest.json",
+    "manifest_sha256": "d553d40b549caa786953a981ea1cbb0fb2331f0449d37b7e53b7d23e6b214d08",
+    "replay": {
+      "command": "PYTHON=python3.13 sh run.sh verify",
+      "evidence_files_checked": 5,
+      "log": "verification/replay.log",
+      "log_sha256": "818850395def525c8958cabed21ce63dd3ee00b3e8441438f304c8ec411e29cc",
+      "ok": true,
+      "replayed_files": 5
+    },
+    "study_run_log": "verification/study.log",
+    "study_run_log_sha256": "d7f034643c0ac844d70f4a3c156d0f6ca3cc9d3da5f946d607014a7fefeed42e"
+  },
+  "gate_checks": {
+    "all_forecasts_finite": true,
+    "all_observation_policies_same_budget": true,
+    "daily_rows": 4380,
+    "dev_year": 2019,
+    "eval_years": [
+      2020,
+      2021
+    ],
+    "persistence_baseline_present": true,
+    "pilot_gate_satisfied": true,
+    "rare_eval_days_present": true,
+    "uniform_budget": [
+      4
+    ],
+    "years_disjoint_dev_eval": true
+  },
+  "id": "15",
+  "name": "gnn-deferred-15-weather",
+  "protocol": {
+    "file": "evidence/protocol.json",
+    "sha256": "d28ebe8b9e284d7dd428d16789849f6e473b9acc32bb42bdb02f4cc17fb3ecd7"
+  },
+  "python": "3.13.18",
+  "release": {
+    "merged": false,
+    "public_release": false,
+    "remote_actions": "none",
+    "state": "local exploratory candidate, unreleased",
+    "uploaded": false
+  },
+  "schema": "gnn-deferred-study-verification/v1",
+  "stage": "exploratory-local-pilot",
+  "study_metadata": {
+    "date": "2026-12-22",
+    "release_boundary": "Local exploratory synthetic field overlay only. No remote writes, publication, merge or deposit. No physical station deployment or WeatherBench claim.",
+    "study": "Deferred Study 15: Weather and adaptive observation"
+  },
+  "test_runs": {
+    "Python 3.13.18": {
+      "command": "PYTHON=python3.13 sh run.sh check",
+      "log": "verification/check.log",
+      "log_sha256": "8e95ab91c5db3bfac4bffb4505e74451438915881c2133fdb1ecb788be11658d",
+      "skipped": 0,
+      "status": "pass",
+      "test_index": "verification/test-index.csv",
+      "test_index_sha256": "d39cbe8f389205507cb82aeeaf146a101e5c957d8d8f5bc47cbb2ff0d84c9950",
+      "tests": 7
+    }
+  },
+  "verification_logs_sha256": {
+    "verification/check.log": "8e95ab91c5db3bfac4bffb4505e74451438915881c2133fdb1ecb788be11658d",
+    "verification/replay.log": "818850395def525c8958cabed21ce63dd3ee00b3e8441438f304c8ec411e29cc",
+    "verification/study.log": "d7f034643c0ac844d70f4a3c156d0f6ca3cc9d3da5f946d607014a7fefeed42e",
+    "verification/test-index.csv": "d39cbe8f389205507cb82aeeaf146a101e5c957d8d8f5bc47cbb2ff0d84c9950"
+  },
+  "verified_utc": "2026-12-23T02:18:07+00:00"
+}

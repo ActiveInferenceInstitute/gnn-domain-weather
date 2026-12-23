@@ -1,0 +1,120 @@
+{
+  "title": "Weather and adaptive observation: where would one more measurement help most?",
+  "question": "Where would one more measurement help most?",
+  "slug": "weather",
+  "category": "Earth systems",
+  "headlines": [
+    "4,380 daily rows; dev/eval years disjoint; all three observation",
+    "Held-out means (lower log score/MSE better): uniform 0.65174 / 0.22924;",
+    "Max-variance beats uniform log score by −0.0744 (lower on 506/730 days)"
+  ],
+  "design": {
+    "data": "Synthetic 6×6 reanalysis-like field over three years (2019 development; Persistence prior with dynamic per-cell volatility scale and Gaussian",
+    "mechanism": "Infer a weather regime, spatial residuals and sensor bias from sparse pressure, wind and temperature. Query a cell, cross-check a station or wait. Prefer lower forecast error within a sampling budget.",
+    "comparison": "Mask reanalysis fields and reveal selected values. Compare uniform, maximum-variance and ensemble sensitivity sampling. Score next-day probabilistic forecasts on held-out years and rare regimes.",
+    "gate": "Proceed once a persistence or fixed forecaster and uniform queries run on disjoint years with identical observation budgets. Defer sensor deployment claims until independent physical station readings are available."
+  },
+  "gate_lines": [
+    "all_forecasts_finite: True",
+    "all_observation_policies_same_budget: True",
+    "daily_rows: 4380",
+    "dev_year: 2019",
+    "persistence_baseline_present: True",
+    "pilot_gate_satisfied: True",
+    "rare_eval_days_present: True"
+  ],
+  "footer": "Publish a station-placement simulator with moving observation gaps. Use reanalysis as a proxy field and disclose that simulated station readings cannot validate physical deployment.",
+  "alt": "Graphical abstract. Where would one more measurement help most?. 4,380 daily rows; dev/eval years disjoint; all three observation Held-out means (lower log score/MSE better): uniform 0.65174 / 0.22924; Max-variance beats uniform log score by −0.0744 (lower on 506/730 days). Scope: Publish a station-placement simulator with moving observation gaps. Use reanalysis as a proxy field and disclose that simulated station readings cannot validate physical deployment.",
+  "primary": {
+    "heading": "Policy comparison (mean per day over held-out years 2020–2021; lower log score/MSE is better)",
+    "header": [
+      "Policy",
+      "Obs cells/day",
+      "Mean log score",
+      "Mean MSE",
+      "Rare log score",
+      "Rare MSE",
+      "Dev log score"
+    ],
+    "rows": [
+      [
+        "uniform",
+        "4",
+        "0.65174",
+        "0.22924",
+        "1.29237",
+        "0.50691",
+        "0.66081"
+      ],
+      [
+        "max_variance",
+        "4",
+        "0.57733",
+        "0.19677",
+        "1.19104",
+        "0.43307",
+        "0.57938"
+      ],
+      [
+        "ensemble_sensitivity",
+        "4",
+        "0.63882",
+        "0.21220",
+        "1.31817",
+        "0.46587",
+        "0.64364"
+      ],
+      [
+        "persistence",
+        "0",
+        "0.68055",
+        "0.18739",
+        "1.04013",
+        "0.40958",
+        "0.69150"
+      ]
+    ]
+  },
+  "secondary": {
+    "heading": "Paired eval-day differences (left minus right; lower is better)",
+    "header": [
+      "Pair metric",
+      "Mean difference",
+      "Rare-regime difference",
+      "Days lower / higher / tied"
+    ],
+    "rows": [
+      [
+        "max_variance_minus_uniform_log_score",
+        "-0.074411",
+        "-0.101337",
+        "506 / 224 / 0"
+      ],
+      [
+        "ensemble_sensitivity_minus_uniform_log_score",
+        "-0.012925",
+        "+0.025795",
+        "399 / 331 / 0"
+      ],
+      [
+        "ensemble_sensitivity_minus_max_variance_log_score",
+        "+0.061486",
+        "+0.127132",
+        "232 / 489 / 9"
+      ],
+      [
+        "uniform_minus_persistence_log_score",
+        "-0.028805",
+        "+0.252243",
+        "511 / 219 / 0"
+      ],
+      [
+        "ensemble_sensitivity_minus_persistence_log_score",
+        "-0.041730",
+        "+0.278038",
+        "532 / 198 / 0"
+      ]
+    ]
+  },
+  "short": "weather"
+}

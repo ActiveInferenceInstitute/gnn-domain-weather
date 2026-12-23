@@ -1,0 +1,344 @@
+{
+  "derived": {
+    "rank": 15,
+    "tests": 3
+  },
+  "evidence": {
+    "analysis.json": {
+      "gate_checks": {
+        "all_forecasts_finite": true,
+        "all_observation_policies_same_budget": true,
+        "daily_rows": 4380,
+        "dev_year": 2019,
+        "eval_years": [
+          2020,
+          2021
+        ],
+        "persistence_baseline_present": true,
+        "pilot_gate_satisfied": true,
+        "rare_eval_days_present": true,
+        "uniform_budget": [
+          4
+        ],
+        "years_disjoint_dev_eval": true
+      },
+      "pairwise": {
+        "ensemble_sensitivity_minus_max_variance_log_score": {
+          "days_left_higher": 489,
+          "days_left_lower": 232,
+          "days_tied": 9,
+          "mean_difference_eval": 0.061485802,
+          "mean_difference_rare_eval": 0.127132253
+        },
+        "ensemble_sensitivity_minus_max_variance_mse": {
+          "days_left_higher": 474,
+          "days_left_lower": 247,
+          "days_tied": 9,
+          "mean_difference_eval": 0.015432998,
+          "mean_difference_rare_eval": 0.032793213
+        },
+        "ensemble_sensitivity_minus_persistence_log_score": {
+          "days_left_higher": 198,
+          "days_left_lower": 532,
+          "days_tied": 0,
+          "mean_difference_eval": -0.041729912,
+          "mean_difference_rare_eval": 0.278038177
+        },
+        "ensemble_sensitivity_minus_persistence_mse": {
+          "days_left_higher": 539,
+          "days_left_lower": 191,
+          "days_tied": 0,
+          "mean_difference_eval": 0.024808305,
+          "mean_difference_rare_eval": 0.05628757
+        },
+        "ensemble_sensitivity_minus_uniform_log_score": {
+          "days_left_higher": 331,
+          "days_left_lower": 399,
+          "days_tied": 0,
+          "mean_difference_eval": -0.012925384,
+          "mean_difference_rare_eval": 0.025794903
+        },
+        "ensemble_sensitivity_minus_uniform_mse": {
+          "days_left_higher": 297,
+          "days_left_lower": 433,
+          "days_tied": 0,
+          "mean_difference_eval": -0.017033985,
+          "mean_difference_rare_eval": -0.041039233
+        },
+        "max_variance_minus_uniform_log_score": {
+          "days_left_higher": 224,
+          "days_left_lower": 506,
+          "days_tied": 0,
+          "mean_difference_eval": -0.074411186,
+          "mean_difference_rare_eval": -0.101337351
+        },
+        "max_variance_minus_uniform_mse": {
+          "days_left_higher": 187,
+          "days_left_lower": 543,
+          "days_tied": 0,
+          "mean_difference_eval": -0.032466983,
+          "mean_difference_rare_eval": -0.073832446
+        },
+        "uniform_minus_persistence_log_score": {
+          "days_left_higher": 219,
+          "days_left_lower": 511,
+          "days_tied": 0,
+          "mean_difference_eval": -0.028804528,
+          "mean_difference_rare_eval": 0.252243274
+        },
+        "uniform_minus_persistence_mse": {
+          "days_left_higher": 593,
+          "days_left_lower": 137,
+          "days_tied": 0,
+          "mean_difference_eval": 0.04184229,
+          "mean_difference_rare_eval": 0.097326803
+        }
+      },
+      "policies": {
+        "ensemble_sensitivity": {
+          "budget_values": [
+            4
+          ],
+          "by_year": {
+            "2019": {
+              "mean_log_score": 0.643644288,
+              "mean_mse": 0.212822647
+            },
+            "2020": {
+              "mean_log_score": 0.641528547,
+              "mean_mse": 0.212785101
+            },
+            "2021": {
+              "mean_log_score": 0.636102074,
+              "mean_mse": 0.211620573
+            }
+          },
+          "mean_dev_log_score": 0.643644288,
+          "mean_dev_mse": 0.212822647,
+          "mean_eval_log_score": 0.638815311,
+          "mean_eval_mse": 0.212202837,
+          "mean_eval_rare_log_score": 1.318169335,
+          "mean_eval_rare_mse": 0.465867168,
+          "rare_eval_days": 74
+        },
+        "max_variance": {
+          "budget_values": [
+            4
+          ],
+          "by_year": {
+            "2019": {
+              "mean_log_score": 0.579379604,
+              "mean_mse": 0.196483223
+            },
+            "2020": {
+              "mean_log_score": 0.58373286,
+              "mean_mse": 0.198089256
+            },
+            "2021": {
+              "mean_log_score": 0.570926157,
+              "mean_mse": 0.19545042
+            }
+          },
+          "mean_dev_log_score": 0.579379604,
+          "mean_dev_mse": 0.196483223,
+          "mean_eval_log_score": 0.577329508,
+          "mean_eval_mse": 0.196769838,
+          "mean_eval_rare_log_score": 1.191037082,
+          "mean_eval_rare_mse": 0.433073955,
+          "rare_eval_days": 74
+        },
+        "persistence": {
+          "budget_values": [
+            0
+          ],
+          "by_year": {
+            "2019": {
+              "mean_log_score": 0.691499834,
+              "mean_mse": 0.190226181
+            },
+            "2020": {
+              "mean_log_score": 0.677711047,
+              "mean_mse": 0.186012339
+            },
+            "2021": {
+              "mean_log_score": 0.683379398,
+              "mean_mse": 0.188776723
+            }
+          },
+          "mean_dev_log_score": 0.691499834,
+          "mean_dev_mse": 0.190226181,
+          "mean_eval_log_score": 0.680545223,
+          "mean_eval_mse": 0.187394531,
+          "mean_eval_rare_log_score": 1.040131158,
+          "mean_eval_rare_mse": 0.409579598,
+          "rare_eval_days": 74
+        },
+        "uniform": {
+          "budget_values": [
+            4
+          ],
+          "by_year": {
+            "2019": {
+              "mean_log_score": 0.66080966,
+              "mean_mse": 0.231382923
+            },
+            "2020": {
+              "mean_log_score": 0.641626619,
+              "mean_mse": 0.226667517
+            },
+            "2021": {
+              "mean_log_score": 0.66185477,
+              "mean_mse": 0.231806126
+            }
+          },
+          "mean_dev_log_score": 0.66080966,
+          "mean_dev_mse": 0.231382923,
+          "mean_eval_log_score": 0.651740694,
+          "mean_eval_mse": 0.229236821,
+          "mean_eval_rare_log_score": 1.292374432,
+          "mean_eval_rare_mse": 0.506906401,
+          "rare_eval_days": 74
+        }
+      },
+      "schema": "weather-observation-pilot-analysis/v1",
+      "unit_of_analysis": "synthetic day within held-out year (730 eval days) and rare-regime subset"
+    },
+    "protocol.json": {
+      "date": "2026-12-22",
+      "forecast_model": {
+        "length_scale_cells": 1.25,
+        "nugget_fraction": 0.05,
+        "observation_update": "exact multivariate Gaussian conditioning on selected cells with zero observation noise plus nugget; predictive log score per cell averaged over grid",
+        "prior_covariance": "diagonal volatility scale times Gaussian kernel exp(-dist^2/(2*ell^2))",
+        "prior_mean": "persistence of previous-day field",
+        "rare_regime": "top decile of daily mean absolute field change from previous day, computed per year",
+        "volatility": "max(0.2, 0.25 + mean absolute field change over prior 5 days)"
+      },
+      "limitations": [
+        "Synthetic spatial field generator, not WeatherBench 2 reanalysis or real stations.",
+        "Gaussian stationary kernel and known volatility proxy; not a calibrated weather forecast model.",
+        "Three synthetic years with dev year excluded from evaluation; rare regime is a synthetic high-change decile.",
+        "No sensor placement or physical deployment claim."
+      ],
+      "observation_policies": {
+        "budget_cells_per_day": 4,
+        "ensemble_sensitivity": "top cells by integrated covariance row sum over all grid cells",
+        "max_variance": "top cells by forecast error scale squared",
+        "persistence": "no observations; previous-day field baseline",
+        "uniform": "uniform random distinct cells (seeded by year/day)"
+      },
+      "release_boundary": "Local exploratory synthetic field overlay only. No remote writes, publication, merge or deposit. No physical station deployment or WeatherBench claim.",
+      "schema": "weather-observation-pilot-protocol/v1",
+      "study": "Deferred Study 15: Weather and adaptive observation",
+      "synthetic_field": {
+        "cells": 36,
+        "days_per_year": 365,
+        "development_year": 2019,
+        "evolution": "0.58*current + 0.27*upwind + 0.15*climatology + seeded Gaussian noise; storm-day noise multiplier on deterministic day pattern",
+        "grid": "6x6",
+        "held_out_years": [
+          2020,
+          2021
+        ],
+        "note": "Synthetic reanalysis-like fields; WeatherBench 2 files were not downloaded.",
+        "seed_base": 15000,
+        "years": [
+          2019,
+          2020,
+          2021
+        ]
+      }
+    },
+    "sample-trace.json": {
+      "day": 0,
+      "grid": 6,
+      "policies": {
+        "ensemble_sensitivity": {
+          "log_score": 0.739510208,
+          "max_posterior_variance": 0.210369463,
+          "mse": 0.227598893,
+          "observed_cells": [
+            14,
+            15,
+            20,
+            21
+          ],
+          "prior_values": [
+            1.455934,
+            1.047152,
+            1.611958,
+            1.203176
+          ],
+          "truth_values": [
+            1.277194,
+            0.212398,
+            2.303889,
+            1.144605
+          ]
+        },
+        "max_variance": {
+          "log_score": 0.598861193,
+          "max_posterior_variance": 0.212624997,
+          "mse": 0.196781918,
+          "observed_cells": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "prior_values": [
+            1.0,
+            0.898461,
+            0.614463,
+            0.205681
+          ],
+          "truth_values": [
+            1.621216,
+            1.320396,
+            1.140656,
+            0.605625
+          ]
+        },
+        "persistence": {
+          "log_score": 0.572720623,
+          "mse": 0.181962223,
+          "observed_cells": []
+        },
+        "uniform": {
+          "log_score": 0.571736452,
+          "max_posterior_variance": 0.211446828,
+          "mse": 0.203133589,
+          "observed_cells": [
+            14,
+            17,
+            25,
+            33
+          ],
+          "prior_values": [
+            1.455934,
+            0.195778,
+            1.807758,
+            0.804154
+          ],
+          "truth_values": [
+            1.277194,
+            0.336236,
+            1.978278,
+            0.533648
+          ]
+        }
+      },
+      "rare": false,
+      "schema": "weather-observation-sample-trace/v1",
+      "year": 2020
+    }
+  },
+  "evidence_files_sha256": {
+    "analysis.json": "a22c5c62b559090e04d8f56a251e8e616e26e3a8edf1323dceceed096209579f",
+    "protocol.json": "d28ebe8b9e284d7dd428d16789849f6e473b9acc32bb42bdb02f4cc17fb3ecd7",
+    "sample-trace.json": "c6304ebf0b7460ae44de174cfc9726b4ed35fd47f38abce553732f3c49a5ba4c"
+  },
+  "evidence_manifest_sha256": "ceb3c02d336689e0a4bb9f602e55ce40fc4b2ba5630440c0c4204bce1ca123d5",
+  "study": 15,
+  "title": "Weather and adaptive observation"
+}
