@@ -229,7 +229,7 @@
       },
       "release_boundary": "Local exploratory synthetic field overlay only. No remote writes, publication, merge or deposit. No physical station deployment or WeatherBench claim.",
       "schema": "weather-observation-pilot-protocol/v1",
-      "study": "Deferred Study 15: Weather and adaptive observation",
+      "study": "GNN Research Study 15: Weather and adaptive observation",
       "synthetic_field": {
         "cells": 36,
         "days_per_year": 365,
@@ -335,10 +335,10 @@
   },
   "evidence_files_sha256": {
     "analysis.json": "a22c5c62b559090e04d8f56a251e8e616e26e3a8edf1323dceceed096209579f",
-    "protocol.json": "d28ebe8b9e284d7dd428d16789849f6e473b9acc32bb42bdb02f4cc17fb3ecd7",
+    "protocol.json": "3fd8e0f0a3b7af4f663314dc7eab4b5d0ede39b2f7657cd6000ac2df9d73ec7d",
     "sample-trace.json": "c6304ebf0b7460ae44de174cfc9726b4ed35fd47f38abce553732f3c49a5ba4c"
   },
-  "evidence_manifest_sha256": "ceb3c02d336689e0a4bb9f602e55ce40fc4b2ba5630440c0c4204bce1ca123d5",
+  "evidence_manifest_sha256": "62566e649ae1f879474c5d310cfbcc0beb8f6344a5bad10aabaafca348530e92",
   "study": 15,
   "title": "Weather and adaptive observation"
 }
