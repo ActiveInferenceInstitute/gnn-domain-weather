@@ -50,7 +50,7 @@ def sha256_file(path: Path) -> str:
 def collect_protocol() -> dict[str, Any]:
     return {
         "schema": "weather-observation-pilot-protocol/v1",
-        "study": "Deferred Study 15: Weather and adaptive observation",
+        "study": "GNN Research Study 15: Weather and adaptive observation",
         "date": "2026-12-22",
         "release_boundary": "Local exploratory synthetic field overlay only. No remote writes, publication, merge or deposit. No physical station deployment or WeatherBench claim.",
         "synthetic_field": {
@@ -269,7 +269,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
     lines = [
         "# Weather and adaptive observation pilot",
         "",
-        "Local exploratory synthetic spatial-field pilot for Deferred Study 15. No remote write or public release occurred.",
+        "Local exploratory synthetic spatial-field pilot for GNN Research Study 15. No remote write or public release occurred.",
         "",
         "## Gate checks",
         "",

@@ -26,7 +26,7 @@ PYTHON=python3.15 sh run.sh paper
 
 : Evidence map from reported claims to local records and scope. {#tbl:evidence-map}
 
-The historical pilot receipt is `verification.json` (schema `gnn-deferred-study-verification/v1`), with logs and test inventory under `verification/`. The paper receipt is `paper/receipt.json`; tracked manuscript artifacts are `paper/gnn-domain-weather.pdf` and `.html`. Every numerical statement traces to `data/measurements.json` and `data/claim_ledger.json`, generated deterministically from committed evidence and validated by the Template evidence registry. Software and data provenance follow citation and FAIR-data practice [@smith2016software; @wilkinson2016fair; @morris2019simulation].
+The historical pilot receipt is `verification.json` (schema `gnn-research-study-verification/v1`), with logs and test inventory under `verification/`. The paper receipt is `paper/receipt.json`; tracked manuscript artifacts are `paper/gnn-domain-weather.pdf` and `.html`. Every numerical statement traces to `data/measurements.json` and `data/claim_ledger.json`, generated deterministically from committed evidence and validated by the Template evidence registry. Software and data provenance follow citation and FAIR-data practice [@smith2016software; @wilkinson2016fair; @morris2019simulation].
 
 This is a public research preprint: the version DOI is
 [10.5281/zenodo.25579885](https://doi.org/10.5281/zenodo.25579885), the concept DOI is

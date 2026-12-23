@@ -16,7 +16,7 @@
   uniform overall (.6388) and worse rare (+.0258). Persistence has lower MSE
   (.1874 vs .2292 uniform) but worse overall log score (.6806); in rare days
   persistence log score is best (1.040), showing metric/regime sensitivity.
-- **Deferred:** WeatherBench 2 ingestion, physical station calibration,
+- **Out of scope:** WeatherBench 2 ingestion, physical station calibration,
   real sensor deployment, real rare-event definitions.
 - **Boundary:** synthetic protocol only; no remote/public/archive action;
   prior receipts preserved.

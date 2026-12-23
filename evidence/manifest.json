@@ -2,10 +2,11 @@
   "code_files": {
     "run.sh": "7f745761c1d8ee3c5bbd2729a6f1d6f6df7252dfe5b25a1fe094dc3c472c7ae9",
     "tests/test_core.py": "b57732269b0809025381f2416a58ee32505b310000fa9336a343b33f697a0f46",
+    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722",
     "tests/test_study.py": "1b02b6eab4f90aec72014da4408c61ffdb4ec3aa1d3b236086fd5a087e4d4d00",
-    "weather_study/__init__.py": "9c9bf0a3bf98ed33b58388f3be0300a29907a742d6aff50afcd111e2fb4bc9c8",
+    "weather_study/__init__.py": "e974e66ecc311779f38e0be1db3819f101ce7204ad4863f8dab53215d3303dfe",
     "weather_study/core.py": "a5d39f1e86a30044ed5d59c76abe8599a4595483cca6fb223f918514a7fb4282",
-    "weather_study/study.py": "ad97f2ec8368e45121152c8d2337fd85e61ba35b2397e4dc67c63dcd9adda99d"
+    "weather_study/study.py": "daae367b13eafc7bd3f6764d0b4fdaa9ca7c3557b0f38504c7d453d32b7f4cf2"
   },
   "created_by": "weather_study.study",
   "evidence_files": {
@@ -18,12 +19,12 @@
       "sha256": "321de2379ac8c75c9597dd3ccecc9a1c8982bd889404c9305c7111a39ea667be"
     },
     "protocol.json": {
-      "bytes": 2168,
-      "sha256": "d28ebe8b9e284d7dd428d16789849f6e473b9acc32bb42bdb02f4cc17fb3ecd7"
+      "bytes": 2172,
+      "sha256": "3fd8e0f0a3b7af4f663314dc7eab4b5d0ede39b2f7657cd6000ac2df9d73ec7d"
     },
     "report.md": {
-      "bytes": 1926,
-      "sha256": "f0355904c1391237b2d4239a74b5a8e041593b6ae88aae82e57206b16542f4e3"
+      "bytes": 1930,
+      "sha256": "a98386ecfdec7a54f4bb678e3efae63878eae5778a72ecf89b2c03365f536f95"
     },
     "sample-trace.json": {
       "bytes": 1502,

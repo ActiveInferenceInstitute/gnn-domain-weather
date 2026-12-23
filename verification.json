@@ -4,34 +4,33 @@
     "sha256": "a22c5c62b559090e04d8f56a251e8e616e26e3a8edf1323dceceed096209579f"
   },
   "code_files_sha256": {
-    "run.sh": "b98b2ee62c38a44f72d0790153de64eb0c4ef431b127e0e8dcdd2151eafcae63",
+    "run.sh": "7f745761c1d8ee3c5bbd2729a6f1d6f6df7252dfe5b25a1fe094dc3c472c7ae9",
     "tests/test_core.py": "b57732269b0809025381f2416a58ee32505b310000fa9336a343b33f697a0f46",
     "tests/test_study.py": "1b02b6eab4f90aec72014da4408c61ffdb4ec3aa1d3b236086fd5a087e4d4d00",
-    "weather_study/__init__.py": "9c9bf0a3bf98ed33b58388f3be0300a29907a742d6aff50afcd111e2fb4bc9c8",
+    "weather_study/__init__.py": "e974e66ecc311779f38e0be1db3819f101ce7204ad4863f8dab53215d3303dfe",
     "weather_study/core.py": "a5d39f1e86a30044ed5d59c76abe8599a4595483cca6fb223f918514a7fb4282",
-    "weather_study/study.py": "ad97f2ec8368e45121152c8d2337fd85e61ba35b2397e4dc67c63dcd9adda99d"
+    "weather_study/study.py": "daae367b13eafc7bd3f6764d0b4fdaa9ca7c3557b0f38504c7d453d32b7f4cf2"
   },
-  "deferred_rank": 15,
   "evidence": {
     "files_sha256": {
       "analysis.json": "a22c5c62b559090e04d8f56a251e8e616e26e3a8edf1323dceceed096209579f",
       "daily-results.json": "321de2379ac8c75c9597dd3ccecc9a1c8982bd889404c9305c7111a39ea667be",
-      "protocol.json": "d28ebe8b9e284d7dd428d16789849f6e473b9acc32bb42bdb02f4cc17fb3ecd7",
-      "report.md": "f0355904c1391237b2d4239a74b5a8e041593b6ae88aae82e57206b16542f4e3",
+      "protocol.json": "3fd8e0f0a3b7af4f663314dc7eab4b5d0ede39b2f7657cd6000ac2df9d73ec7d",
+      "report.md": "a98386ecfdec7a54f4bb678e3efae63878eae5778a72ecf89b2c03365f536f95",
       "sample-trace.json": "c6304ebf0b7460ae44de174cfc9726b4ed35fd47f38abce553732f3c49a5ba4c"
     },
     "manifest": "evidence/manifest.json",
-    "manifest_sha256": "d553d40b549caa786953a981ea1cbb0fb2331f0449d37b7e53b7d23e6b214d08",
+    "manifest_sha256": "62566e649ae1f879474c5d310cfbcc0beb8f6344a5bad10aabaafca348530e92",
     "replay": {
       "command": "PYTHON=python3.13 sh run.sh verify",
       "evidence_files_checked": 5,
       "log": "verification/replay.log",
-      "log_sha256": "818850395def525c8958cabed21ce63dd3ee00b3e8441438f304c8ec411e29cc",
+      "log_sha256": "5cb005a92700a0d4fb442124e5e4ac42e87ae4462dec4ac0691b9c105777e1ba",
       "ok": true,
       "replayed_files": 5
     },
     "study_run_log": "verification/study.log",
-    "study_run_log_sha256": "d7f034643c0ac844d70f4a3c156d0f6ca3cc9d3da5f946d607014a7fefeed42e"
+    "study_run_log_sha256": "73218bb69e21a8b9656c51c875a0b347cd2324113af11a455b72032ca6ac4935"
   },
   "gate_checks": {
     "all_forecasts_finite": true,
@@ -51,10 +50,10 @@
     "years_disjoint_dev_eval": true
   },
   "id": "15",
-  "name": "gnn-deferred-15-weather",
+  "name": "gnn-domain-weather",
   "protocol": {
     "file": "evidence/protocol.json",
-    "sha256": "d28ebe8b9e284d7dd428d16789849f6e473b9acc32bb42bdb02f4cc17fb3ecd7"
+    "sha256": "3fd8e0f0a3b7af4f663314dc7eab4b5d0ede39b2f7657cd6000ac2df9d73ec7d"
   },
   "python": "3.13.18",
   "release": {
@@ -64,12 +63,13 @@
     "state": "local exploratory candidate, unreleased",
     "uploaded": false
   },
-  "schema": "gnn-deferred-study-verification/v1",
+  "research_rank": 15,
+  "schema": "gnn-research-study-verification/v1",
   "stage": "exploratory-local-pilot",
   "study_metadata": {
     "date": "2026-12-22",
     "release_boundary": "Local exploratory synthetic field overlay only. No remote writes, publication, merge or deposit. No physical station deployment or WeatherBench claim.",
-    "study": "Deferred Study 15: Weather and adaptive observation"
+    "study": "GNN Research Study 15: Weather and adaptive observation"
   },
   "test_runs": {
     "Python 3.13.18": {
@@ -85,8 +85,8 @@
   },
   "verification_logs_sha256": {
     "verification/check.log": "8e95ab91c5db3bfac4bffb4505e74451438915881c2133fdb1ecb788be11658d",
-    "verification/replay.log": "818850395def525c8958cabed21ce63dd3ee00b3e8441438f304c8ec411e29cc",
-    "verification/study.log": "d7f034643c0ac844d70f4a3c156d0f6ca3cc9d3da5f946d607014a7fefeed42e",
+    "verification/replay.log": "5cb005a92700a0d4fb442124e5e4ac42e87ae4462dec4ac0691b9c105777e1ba",
+    "verification/study.log": "73218bb69e21a8b9656c51c875a0b347cd2324113af11a455b72032ca6ac4935",
     "verification/test-index.csv": "d39cbe8f389205507cb82aeeaf146a101e5c957d8d8f5bc47cbb2ff0d84c9950"
   },
   "verified_utc": "2026-12-23T02:18:07+00:00"

@@ -2,7 +2,7 @@
 
 Primary evidence is shown in [@fig:results], secondary comparison in [@fig:sensitivity] and gate verification in [@fig:checks].
 
-Local exploratory synthetic spatial-field pilot for Deferred Study 15. No remote write or public release occurred.
+Local exploratory synthetic spatial-field pilot for GNN Research Study 15. No remote write or public release occurred.
 
 ## Gate checks
 
