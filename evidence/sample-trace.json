@@ -1,0 +1,83 @@
+{
+  "day": 0,
+  "grid": 6,
+  "policies": {
+    "ensemble_sensitivity": {
+      "log_score": 0.739510208,
+      "max_posterior_variance": 0.210369463,
+      "mse": 0.227598893,
+      "observed_cells": [
+        14,
+        15,
+        20,
+        21
+      ],
+      "prior_values": [
+        1.455934,
+        1.047152,
+        1.611958,
+        1.203176
+      ],
+      "truth_values": [
+        1.277194,
+        0.212398,
+        2.303889,
+        1.144605
+      ]
+    },
+    "max_variance": {
+      "log_score": 0.598861193,
+      "max_posterior_variance": 0.212624997,
+      "mse": 0.196781918,
+      "observed_cells": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "prior_values": [
+        1.0,
+        0.898461,
+        0.614463,
+        0.205681
+      ],
+      "truth_values": [
+        1.621216,
+        1.320396,
+        1.140656,
+        0.605625
+      ]
+    },
+    "persistence": {
+      "log_score": 0.572720623,
+      "mse": 0.181962223,
+      "observed_cells": []
+    },
+    "uniform": {
+      "log_score": 0.571736452,
+      "max_posterior_variance": 0.211446828,
+      "mse": 0.203133589,
+      "observed_cells": [
+        14,
+        17,
+        25,
+        33
+      ],
+      "prior_values": [
+        1.455934,
+        0.195778,
+        1.807758,
+        0.804154
+      ],
+      "truth_values": [
+        1.277194,
+        0.336236,
+        1.978278,
+        0.533648
+      ]
+    }
+  },
+  "rare": false,
+  "schema": "weather-observation-sample-trace/v1",
+  "year": 2020
+}

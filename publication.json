@@ -1,0 +1,19 @@
+{
+  "alt": "Graphical abstract. Where would one more measurement help most?. 4,380 daily rows; dev/eval years disjoint; all three observation Held-out means (lower log score/MSE better): uniform 0.65174 / 0.22924; Max-variance beats uniform log score by −0.0744 (lower on 506/730 days). Scope: Publish a station-placement simulator with moving observation gaps. Use reanalysis as a proxy field and disclose that simulated station readings cannot validate physical deployment.",
+  "category": "Earth systems",
+  "components": {
+    "scripts/illustrate.py": "ab8c2eb6fe1b34679ebb71f5356ce0d434910f056100fa8f578f4cd90b7ffd60",
+    "scripts/offline.py": "22aa90ea607491b6d07afab285ce9f5f5dd9e580a1dcdcc126ddc1b059ebe614",
+    "scripts/register.py": "36cb53da263a6bd46d2a6491f5d99c45cef34ae183cbb9f40b3b1d5f1b10392b",
+    "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
+    "tests/test_publication.py": "a0b3da7a5c3e1c05b00799277b77a16dceaa7e27bb70d517fc7151361a826b17"
+  },
+  "heading": "Where would one more measurement help most?",
+  "release_status": "unreleased",
+  "studies": [
+    "Policy comparison (mean per day over held-out years 2020–2021; lower log score/MSE is better)",
+    "Paired eval-day differences (left minus right; lower is better)"
+  ],
+  "title": "Weather and adaptive observation: where would one more measurement help most?",
+  "version": "2026.12.23"
+}

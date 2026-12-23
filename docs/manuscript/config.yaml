@@ -1,0 +1,33 @@
+paper:
+  title: "Weather and adaptive observation: where would one more measurement help most?"
+  cover:
+    image: docs/manuscript/figures/cover.png
+    alt: "Graphical abstract. Where would one more measurement help most?. 4,380 daily rows; dev/eval years disjoint; all three observation Held-out means (lower log score/MSE better): uniform 0.65174 / 0.22924; Max-variance beats uniform log score by −0.0744 (lower on 506/730 days). Scope: Publish a station-placement simulator with moving observation gaps. Use reanalysis as a proxy field and disclose that simulated station readings cannot validate physical deployment."
+  frontmatter:
+  - 00a_plate.md
+  - 00b_plate.md
+  - 00c_plate.md
+  - 00d_plate.md
+authors:
+- name: Daniel Ari Friedman
+  affiliation: Active Inference Institute
+  email: daniel@activeinference.institute
+  orcid: 0000-0001-6232-9096
+publication:
+  release_status: unreleased
+metadata:
+  language: en
+manuscript_dir: docs/manuscript
+rendering:
+  section_breaks: false
+  figure_height_fraction: 0.59
+  front_matter_figure_height_fraction: 0.64
+  cover_height_fraction: 0.51
+  include_date: false
+render:
+  formats:
+    pdf: true
+    html: true
+    slides: false
+    docx: false
+    epub: false
