@@ -1,4 +1,9 @@
 {
+  "alphaxiv": {
+    "slug": "2612.weather-adaptive-observation-measurement",
+    "track": "ai",
+    "url": "https://www.alphaxiv.org/abs/2612.weather-adaptive-observation-measurement"
+  },
   "alt": "Graphical abstract. Where would one more measurement help most?. 4,380 daily rows; dev/eval years disjoint; all three observation Held-out means (lower log score/MSE better): uniform 0.65174 / 0.22924; Max-variance beats uniform log score by −0.0744 (lower on 506/730 days). Scope: Publish a station-placement simulator with moving observation gaps. Use reanalysis as a proxy field and disclose that simulated station readings cannot validate physical deployment.",
   "category": "Earth systems",
   "components": {
