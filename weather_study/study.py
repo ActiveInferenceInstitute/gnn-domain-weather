@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import math
 import statistics
 import tempfile
 from collections import defaultdict
@@ -214,12 +215,19 @@ def summarize(rows: list[dict[str, Any]]) -> dict[str, Any]:
         and policies["ensemble_sensitivity"]["budget_values"] == [BUDGET],
         "persistence_baseline_present": policies["persistence"]["budget_values"] == [0],
         "all_forecasts_finite": all(
-            row["log_score"] == row["log_score"] and row["mse"] == row["mse"] for row in rows
+            math.isfinite(row["log_score"]) and math.isfinite(row["mse"]) for row in rows
         ),
         "rare_eval_days_present": policies["uniform"]["rare_eval_days"] > 0,
         "daily_rows": len(rows),
-        "pilot_gate_satisfied": True,
     }
+    gate["pilot_gate_satisfied"] = (
+        len(rows) == len(YEARS) * DAYS_PER_YEAR * (len(POLICIES) + 1)
+        and gate["all_forecasts_finite"]
+        and gate["all_observation_policies_same_budget"]
+        and gate["persistence_baseline_present"]
+        and gate["rare_eval_days_present"]
+        and gate["years_disjoint_dev_eval"]
+    )
     return {
         "schema": "weather-observation-pilot-analysis/v1",
         "unit_of_analysis": "synthetic day within held-out year (730 eval days) and rare-regime subset",
@@ -363,7 +371,16 @@ def verify_existing() -> dict[str, Any]:
     for relative, expected in manifest["evidence_files"].items():
         if sha256_file(existing / relative) != expected["sha256"]:
             raise ValueError(f"Evidence changed: {relative}")
-    for relative, expected in manifest["code_files"].items():
+    code_files = manifest["code_files"]
+    if existing == ROOT / "evidence":
+        # The publication binds the original code. Check the current replay separately.
+        receipt = json.loads((ROOT / "replay.json").read_text(encoding="utf-8"))
+        if receipt["manifest_sha256"] != sha256_file(existing / "manifest.json"):
+            raise ValueError("Published manifest changed")
+        if receipt["code_files"].keys() != code_files.keys():
+            raise ValueError("Replay code inventory changed")
+        code_files = receipt["code_files"]
+    for relative, expected in code_files.items():
         if sha256_file(ROOT / relative) != expected:
             raise ValueError(f"Code changed: {relative}")
     with tempfile.TemporaryDirectory(prefix="weather-replay-") as folder:

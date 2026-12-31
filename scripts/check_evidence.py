@@ -18,6 +18,11 @@ def main() -> int:
     manifest_path = ROOT / "evidence" / "manifest.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     errors = []
+    receipt = json.loads((ROOT / "replay.json").read_text(encoding="utf-8"))
+    if receipt["manifest_sha256"] != sha(manifest_path):
+        errors.append("published manifest changed")
+    if receipt["code_files"].keys() != manifest["code_files"].keys():
+        errors.append("replay code inventory changed")
     for rel, rec in manifest.get("evidence_files", {}).items():
         path = ROOT / "evidence" / rel
         expected = rec.get("sha256") if isinstance(rec, dict) else rec
@@ -25,12 +30,9 @@ def main() -> int:
             errors.append(f"missing evidence file {rel}")
         elif sha(path) != expected:
             errors.append(f"evidence hash mismatch {rel}")
-    created = str(manifest.get("created_by", ""))
-    pkg = created.split(".")[0] if created else ""
-    for name, expected in manifest.get("code_files", {}).items():
-        candidates = [ROOT / pkg / name, ROOT / "scripts" / name, ROOT / name]
-        path = next((p for p in candidates if p.is_file()), None)
-        if path is None:
+    for name, expected in receipt["code_files"].items():
+        path = ROOT / name
+        if not path.is_file():
             errors.append(f"missing code file {name}")
         elif sha(path) != expected:
             errors.append(f"code hash mismatch {name}")

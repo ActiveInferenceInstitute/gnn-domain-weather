@@ -16,6 +16,22 @@ class WeatherStudyTests(unittest.TestCase):
         self.assertIn("WeatherBench 2", " ".join(protocol["limitations"]))
         self.assertIn("uniform", protocol["observation_policies"])
 
+    def test_pilot_gate_rejects_failed_persistence_baseline_present(self):
+        rows = study.run_all()
+        self.assertTrue(study.summarize(rows)["gate_checks"]["pilot_gate_satisfied"])
+
+        rows[0]["budget"] = 1
+        gate = study.summarize(rows)["gate_checks"]
+        self.assertFalse(gate["persistence_baseline_present"])
+        self.assertFalse(gate["pilot_gate_satisfied"])
+
+    def test_infinite_forecast_fails_gate(self):
+        rows = study.run_all()
+        rows[0]["mse"] = float("inf")
+        gate = study.summarize(rows)["gate_checks"]
+        self.assertFalse(gate["all_forecasts_finite"])
+        self.assertFalse(gate["pilot_gate_satisfied"])
+
     def test_generate_and_verify_evidence(self):
         with tempfile.TemporaryDirectory() as folder:
             target = Path(folder) / "evidence"

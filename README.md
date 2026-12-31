@@ -45,3 +45,14 @@ PYTHON=python3.15 sh run.sh paper   # requires TEMPLATE_ROOT pinned Template che
 Publish a station-placement simulator with moving observation gaps. Use reanalysis as a proxy field and disclose that simulated station readings cannot validate physical deployment.
 
 See `docs/review.md` and `docs/claims.md` for limitations and claim provenance. Data and software provenance follow citation and FAIR-data practice.
+
+### Replay after the pilot gate correction
+
+The published manifest and its source hashes describe the original release.
+`replay.json` binds that manifest to the current source hashes. Run
+`sh run.sh evidence` to check both bindings and `sh run.sh verify` to regenerate
+the pilot in a temporary directory and compare the outputs byte for byte.
+To reproduce the receipt, use the `code_files` from a fresh
+`python -m weather_study.study run --out NEW_DIRECTORY` manifest and the SHA-256
+of the published `evidence/manifest.json`. Confirm all evidence hashes match
+before updating the replay receipt.
