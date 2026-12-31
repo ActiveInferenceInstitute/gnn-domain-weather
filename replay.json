@@ -1,0 +1,12 @@
+{
+  "code_files": {
+    "run.sh": "7f745761c1d8ee3c5bbd2729a6f1d6f6df7252dfe5b25a1fe094dc3c472c7ae9",
+    "tests/test_core.py": "b57732269b0809025381f2416a58ee32505b310000fa9336a343b33f697a0f46",
+    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722",
+    "tests/test_study.py": "e7ecc6c7cd0371b52cd8851634a76a2003639ac585a3d6fffd567eac5804a467",
+    "weather_study/__init__.py": "e974e66ecc311779f38e0be1db3819f101ce7204ad4863f8dab53215d3303dfe",
+    "weather_study/core.py": "a5d39f1e86a30044ed5d59c76abe8599a4595483cca6fb223f918514a7fb4282",
+    "weather_study/study.py": "a8bc5c58979cf228229090f7b220d79a13de8e9e3736d87a3a979680003e06ac"
+  },
+  "manifest_sha256": "62566e649ae1f879474c5d310cfbcc0beb8f6344a5bad10aabaafca348530e92"
+}
