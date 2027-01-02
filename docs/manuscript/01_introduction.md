@@ -1,8 +1,9 @@
 # Introduction
 
-Publish a station-placement simulator with moving observation gaps. Use reanalysis as a proxy field and disclose that simulated station readings cannot validate physical deployment.
+The research program proposes station placement with moving observation gaps.
+This pilot studies a narrower question using a generated spatial field.
 
-This paper reports **Weather and adaptive observation** in the GNN program's Adaptive sensing track at stage `Extend`. The motivating question is: **Where would one more measurement help most?** The study tests the comparison "Mask reanalysis fields and reveal selected values. Compare uniform, maximum-variance and ensemble sensitivity sampling. Score next-day probabilistic forecasts on held-out years and rare regimes." in a bounded local design.
+This paper reports **Weather and adaptive observation** in the GNN program's Adaptive sensing track at stage `Extend`. The motivating question is **Where would one more measurement help most?** We compare how three cell selection policies reconstruct the current day's synthetic field under the same budget.
 
 **Research questions and contributions.** The pilot builds: - Synthetic 6×6 reanalysis-like field over three years (2019 development;
   2020–2021 held out), 365 days/year, seeded AR/advection evolution with
@@ -27,8 +28,8 @@ The study design is summarized in [@fig:design].
 |:---|:---|
 | Question | Where would one more measurement help most? |
 | Field / program | Earth systems / Adaptive sensing |
-| Mechanism | Infer a weather regime, spatial residuals and sensor bias from sparse pressure, wind and temperature. Query a cell, cross-check a station or wait. Prefer lower forecast error within a sampling budget. |
-| Comparison | Mask reanalysis fields and reveal selected values. Compare uniform, maximum-variance and ensemble sensitivity sampling. Score next-day probabilistic forecasts on held-out years and rare regimes. |
-| Data | Pinned WeatherBench 2 variables, grids and UTC times plus a versioned collection of synthetic masks aligned to that grid. |
+| Mechanism | Use the previous day's full field as a persistence prior. Condition the Gaussian model on four selected cells from the current day. |
+| Comparison | Compare uniform, maximum-variance and ensemble sensitivity against persistence with no current-day observations. Score the full current-day grid, including revealed cells, on held-out synthetic years and rare regimes. |
+| Data | Seeded synthetic 6×6 fields. WeatherBench 2 and physical station observations were outside this pilot. |
 
 The remainder describes the protocol and methods (Section 2), reports the committed results (Section 3), discusses validity boundaries and next tests (Section 4), and records reproduction and claim provenance (Section 5).

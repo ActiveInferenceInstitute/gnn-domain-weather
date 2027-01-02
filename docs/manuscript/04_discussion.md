@@ -17,7 +17,9 @@
   score/regime dependence rather than uniform superiority.
 - Full tables: evidence/report.md (`evidence/report.md`), analysis.json (`evidence/analysis.json`).
 
-The comparison is bounded by the recorded gate and release boundary: Publish a station-placement simulator with moving observation gaps. Use reanalysis as a proxy field and disclose that simulated station readings cannot validate physical deployment.
+All sensing policies see the previous day's full field and are scored on
+the same day's reconstruction after their allotted readings. A continuous
+sparse-station deployment would need to account for missing prior fields.
 
 ## Relation to prior work and program context
 
@@ -32,7 +34,12 @@ See docs/review.md (`docs/review.md`).
 
 ## Implications and next tests
 
-The study's scale path is: Expand the Institute’s four-state weather example to a coastal region with sparse stations, then to linked regions and moving fronts. Begin by choosing observations for a fixed forecaster. Next tests should preserve the committed gate, separate synthetic fixtures from empirical data, and evaluate acquisition, inference or policy alternatives under matched budgets.
+The [GEO_INFER daily gauge replay](https://github.com/ActiveInferenceInstitute/GEO_INFER/blob/c5960e250a36add265888c67f4fa25c17ad0663e/GEO-INFER-INTRA/docs/examples/gauge_replay.md)
+offers a separate empirical example of choosing one observed gauge per day.
+Its river discharge records were not used in this pilot and cannot validate
+weather prediction or station placement. A weather follow-up could keep the
+sampling budgets matched and evaluate forecasts made before the target day's
+observations are available.
 
 ## Conclusion
 
