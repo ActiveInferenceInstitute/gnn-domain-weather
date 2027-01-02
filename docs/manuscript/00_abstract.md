@@ -5,13 +5,14 @@
 **Approach.** - Synthetic 6×6 reanalysis-like field over three years (2019 development;
   2020–2021 held out), 365 days/year, seeded AR/advection evolution with
   deterministic storm-day noise.
-- Persistence prior with dynamic per-cell volatility scale and Gaussian
-  spatial covariance kernel; observations reveal 4 cells/day and update the
-  full grid by exact Gaussian conditioning.
+- A persistence prior from the previous day's full field, per-cell volatility
+  and a Gaussian spatial covariance kernel support reconstruction of the
+  current day's field after revealing 4 simulated cells.
 - Policies under identical 4-cell budget: `uniform`, `max_variance` (largest
   error scale), `ensemble_sensitivity` (largest integrated covariance row
-  sum), plus 0-observation persistence baseline. Score: mean cell log score
-  and MSE, with a rare-regime top-decile subset.
+  sum), plus a persistence baseline with 0 current-day observations. Scores
+  cover the full current-day grid, including revealed cells, with a
+  rare-regime top-decile subset.
 
 **Findings.** - **4,380 daily rows**; dev/eval years disjoint; all three observation
   policies use exactly **4 cells/day**; persistence baseline has 0 obs;

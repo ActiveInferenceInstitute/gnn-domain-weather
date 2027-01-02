@@ -31,4 +31,8 @@ Local exploratory synthetic spatial-field pilot for GNN Research Study 15. No re
 
 ## Interpretation boundary
 
-Synthetic Gaussian spatial field and stationary covariance forecast model; WeatherBench 2 and physical station data were not used. The rare regime is a synthetic high-change decile. Results test the observation-policy mechanics on held-out synthetic years only and make no sensor deployment or physical-weather claim.
+The scores measure same-day reconstruction of a synthetic spatial field,
+including the cells revealed by each sensing policy. WeatherBench 2 and
+physical station data were outside the pilot. The rare regime is a synthetic
+high-change decile. These results establish neither next-day forecast skill
+nor physical station deployment performance.
